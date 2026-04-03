@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODOLIST</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="tela-login" class="tela-login">
+        <div class="caixa-login">
+            <h2>Bem-vindo</h2>
+            <p>Crie sua conta para começar</p>
+            <input type="text" id="nome-usuario" placeholder="Digite seu nome">
+            <input type="text" id="email-usuario" placeholder="Digite seu e-mail">
+            <input type="text" id="foto-usuario" placeholder="URL da foto (opcional)">
+            <button onclick="criarConta()">Criar Conta</button>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <aside class="barralateral">
+            <div class="perfil">
+                <img src="" alt="Avatar">
+                <div class="info-perfil"> <span>Meu Nome</span>
+                    <p class="email">meuemail@teste.com</p>
+                    <button id="btn-sair" onclick="Logout()">Sair</button>
+                </div>
+            </div>
+
+            <ul class="item-menu" id="menu-lateral">
+                <li class="ativo">☀️ Meu Dia</li>
+                <li>⭐ Importante</li>
+                <li>🏠 Casa</li>
+                <li>💼 Trabalho</li>
+            </ul>
+
+            <div class="criar-aba">
+                <input type="text" id="nova-aba" placeholder="Nova lista">
+                <button onclick="criarAba()">+</button>
+            </div>
+        </aside>
+
+        <main class="principal">
+
+            <header class="cabecalho">
+                <h2 id="titulo"> ☀️ Meu Dia</h2>
+                <p id="data-atual"></p>
+            </header>
+
+            <div class="entradas">
+                <input type="text" id="entrada-tarefa" placeholder="Insira sua Tarefa">
+                <input type="date" id="entrada-data" />
+                <input type="time" id="entrada-hora" />
+                <button onclick="adicionarTarefa()">Adicionar</button>
+            </div>
+
+            <ul id="lista-tarefas"></ul>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

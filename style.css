@@ -1,0 +1,368 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #004e4a;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Tela de login */
+
+.tela-login {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(to right, #003d39, #005e5a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.caixa-login {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 350px;
+}
+
+.caixa-login h2 {
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.caixa-login p {
+    color: #555;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.caixa-login input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+.caixa-login button {
+    width: 100%;
+    background-color: #008983;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.caixa-login button:hover {
+    background-color: #00A49d;
+}
+
+/* Menu lateral */
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.barralateral {
+    width: 280px;
+    background-image: linear-gradient(to right, #008983, #00A49d);
+    border-right: 1px solid #000;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.perfil {
+    padding: 0 20px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    border-bottom: 1px solid #000;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.perfil .email {
+    font-size: 12px;
+    font-weight: normal;
+    color: #000;
+    margin-top: 2px;
+}
+
+.perfil img {
+    width: 40px;
+    border-radius: 50%;
+    border: 1px solid #000
+}
+
+#btn-sair {
+    background: none;
+    border: none;
+    color: #ff6b6b;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 5px;
+    text-align: left;
+    padding: 0;
+}
+
+#btn-sair:hover {
+    color: #ff3b3b;
+    text-decoration: underline;
+}
+
+.item-menu {
+    list-style: none;
+}
+
+.item-menu li {
+    padding: 12px 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 16px;
+    color: #000;
+    transition: background-color 0.2s;
+}
+
+.nome-aba {
+    flex: 1;
+}
+
+.acoes-aba {
+    display: none;
+    gap: 10px;
+}
+
+.item-menu li:hover .acoes-aba {
+    display: flex;
+}
+
+.acoes-aba button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.acoes-aba button:hover {
+    opacity: 1;
+}
+
+.item-menu li:hover {
+    background-color: #006d68;
+}
+
+.item-menu li.ativo {
+    background-color: #006d68;
+    font-weight: bold;
+    border-left: 3px solid #00a8ec
+}
+
+.criar-aba {
+    padding: 15px 20px;
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+    border-top: 1px solid #000;
+}
+
+.criar-aba input {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    outline: none;
+    color: #000;
+}
+
+.criar-aba button {
+    background-color: #004e4a;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.criar-aba button:hover {
+    background-color: #003d39;
+}
+
+/* Conteúdo principal */
+
+.principal {
+    flex: 1;
+    padding: 40px 60px;
+    overflow-y: auto;
+}
+
+.cabecalho {
+    margin-bottom: 30px;
+}
+
+.cabecalho h2 {
+    font-size: 32px;
+    color: #000;
+}
+
+.cabecalho p {
+    color: #000;
+    margin-top: 5px;
+}
+
+.entradas {
+    background-image: linear-gradient(to right, #008983, #00A49d);
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 5px 5px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.entradas input {
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    outline: none;
+    background-color: #ffffff;
+    color: #000;
+}
+
+.entradas input[type="text"] {
+    flex: 1;
+}
+
+.entradas button {
+    background-color: #fff;
+    border: none;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: bold;
+}
+
+.entradas button:hover {
+    background-color: #f0f0f0;
+}
+
+#lista-tarefas {
+    list-style: none;
+}
+
+.tarefa-principal {
+    background-image: linear-gradient(to right, #008983, #00A49d);
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 5px 5px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.titulo-tarefa {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid black;
+    padding-bottom: 10px;
+}
+
+.titulo-tarefa span {
+    cursor: pointer;
+    color: red;
+}
+
+/* Subtarefas */
+
+.botaoSubItem {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+
+}
+
+.botaoSubItem input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    outline: none;
+    background-color: #fff;
+    color: #000;
+}
+
+.botaoSubItem button {
+    padding: 8px 15px;
+    cursor: pointer;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.botaoSubItem button:hover {
+    background-color: #f0f0f0;
+}
+
+.lista-sub {
+    margin-left: 20px;
+    list-style: none;
+}
+
+.sub-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 0;
+    color: #000;
+}
+
+.oculto {
+    display: none !important;
+}
+
+@media (max-width: 768px) {
+
+    .barralateral {
+        display: none;
+    }
+
+    .principal {
+        padding: 20px 15px;
+    }
+
+    .cabecalho h2 {
+        font-size: 26px;
+    }
+
+    .entradas {
+        flex-direction: column;
+    }
+}
